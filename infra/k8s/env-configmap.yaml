@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: env-configmap-coll-11af786beb57462287e3e57b14f159b2-deployment-eb39d1d0-c4ff-46fb-b884-67aa76feb3d5
+  namespace: apps-prod
+data:
+    REQUEST_LOG_METHOD: "False"
+    REQUEST_LOG_STATUS: "False"
+    REQUEST_LOG_HEADERS: "False"
+    REQUEST_LOG_BODY: "False"
+    REQUEST_LOG_URL: "False"
+    REQUEST_LOG_RESPONSE_TIME: "False"
+    REQUEST_LOG_QUERY_PARAMS: "False"
+    REQUEST_LOG_FORMAT: "Apache"
